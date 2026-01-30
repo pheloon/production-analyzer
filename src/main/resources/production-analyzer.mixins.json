@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "xyz.pheloon.productionanalyzer.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"BlockEntityMixin",
+		"BlockMixin",
+		"HopperBlockEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

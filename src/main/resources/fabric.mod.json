@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "production-analyzer",
+	"version": "${version}",
+	"name": "Production Analyzer",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/production-analyzer/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"xyz.pheloon.productionanalyzer.ProductionAnalyzer"
+		],
+		"client": [
+			"xyz.pheloon.productionanalyzer.ProductionAnalyzerClient"
+		]
+	},
+	"mixins": [
+		"production-analyzer.mixins.json",
+		{
+			"config": "production-analyzer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
